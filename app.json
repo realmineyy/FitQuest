@@ -12,7 +12,11 @@
       "backgroundColor": "#ffffff"
     },
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.ajjs06032.FitQuest",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
     },
     "android": {
       "adaptiveIcon": {
@@ -25,6 +29,17 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-secure-store"
+    ],
+    "extra": {
+      "supabaseUrl": "https://vhnbelruhhodhkeskytj.supabase.co",
+      "supabaseAnonKey": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InZobmJlbHJ1aGhvZGhrZXNreXRqIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzI1MTY2NzUsImV4cCI6MjA4ODA5MjY3NX0.D6S2JFg4Q_OBa_0xQ69EgpSlT_Dt7Qcf4IWdVX31-rc",
+      "revenuecatIosPublicKey": "appl_PCbKSeWruGzGkIPKzEVUhmyKCTf",
+      "eas": {
+        "projectId": "d579ae93-f648-483e-a14b-a8739aced9a0"
+      }
     }
   }
 }
